@@ -1,0 +1,7 @@
+torch>=2.2
+tqdm
+numpy
+sacrebleu
+sentencepiece
+transformers>=4.42
+accelerate
